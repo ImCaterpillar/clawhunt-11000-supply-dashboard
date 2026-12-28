@@ -1,0 +1,212 @@
+[
+  {
+    "id": "V01",
+    "category": "视觉",
+    "assertion": "在 1440x900 桌面视口下首屏 KPI 区完整展示 4 张指标卡且无明显横向溢出",
+    "threshold": "4 张卡片且 document.documentElement.scrollWidth <= innerWidth + 2",
+    "evidence_selector": "section[data-testid='kpi-cards'] .kpi-card"
+  },
+  {
+    "id": "V02",
+    "category": "视觉",
+    "assertion": "营收环比上涨徽标为绿色系且带 + 号，下跌为红色系，颜色语义一致",
+    "threshold": "up-pos 计算颜色 R<100,G>120；down-neg R>180,G<150；正增长文本含 '+'",
+    "evidence_selector": "[data-testid='kpi-revenue-mom']"
+  },
+  {
+    "id": "V03",
+    "category": "视觉",
+    "assertion": "折线图 SVG 完整渲染且含折线、面积与坐标轴刻度文字，非空白占位",
+    "threshold": "polyline 点数 >= 4 且 text.axis-label 数量 >= 5",
+    "evidence_selector": "[data-testid='line-trend-svg']"
+  },
+  {
+    "id": "V04",
+    "category": "视觉",
+    "assertion": "折线图 X 轴刻度标签不重叠（相邻标签水平间距大于标签宽度）",
+    "threshold": "相邻可见 X 轴文本包围盒重叠数 = 0",
+    "evidence_selector": "[data-testid='line-trend-svg'] text.axis-label"
+  },
+  {
+    "id": "V05",
+    "category": "视觉",
+    "assertion": "品类柱状排行包含 SVG 柱形与横向条形列表两种可读视图",
+    "threshold": "category-bar-svg 内 rect 数 == bar-list 内行数且 >= 1",
+    "evidence_selector": "[data-testid='category-bar-svg']"
+  },
+  {
+    "id": "V06",
+    "category": "视觉",
+    "assertion": "热力矩阵行列为大区×月份网格且每个单元格有背景色填充",
+    "threshold": "5 行数据行，每个 heat-cell 的 computed backgroundColor 非透明",
+    "evidence_selector": "[data-testid='heatmap-table']"
+  },
+  {
+    "id": "V07",
+    "category": "视觉",
+    "assertion": "热力色阶图例为连续渐变并标注低/高两端含义",
+    "threshold": "图例宽度 >= 80px 且包含 linear-gradient 背景与低/高文本",
+    "evidence_selector": "[data-testid='heatmap-legend']"
+  },
+  {
+    "id": "V08",
+    "category": "视觉",
+    "assertion": "暗色模式下主标题与正文文字对背景对比度满足可读性",
+    "threshold": "标题 computed color 与 panel 背景对比度 >= 4.5:1",
+    "evidence_selector": "h1"
+  },
+  {
+    "id": "V09",
+    "category": "视觉",
+    "assertion": "切换浅色主题后根容器 data-theme 变为 light 且卡片背景变为浅色",
+    "threshold": "data-theme='light' 且 KPI 卡片背景亮度 >= 230",
+    "evidence_selector": "[data-testid='app-root']"
+  },
+  {
+    "id": "V10",
+    "category": "视觉",
+    "assertion": "页面整体中文排版干净无乱码（无替换符或 GBK 错码片段）",
+    "threshold": "body.innerText 不包含 '' 与 '' 等 mojibake 片段",
+    "evidence_selector": "body"
+  },
+  {
+    "id": "F01",
+    "category": "功能",
+    "assertion": "点击预设 B2 后大区与渠道筛选联动生效并更新 KPI 与三张图",
+    "threshold": "激活维度数变为 4，营收 KPI 与 B2 基准 7436870 一致",
+    "evidence_selector": "[data-testid='preset-B2']"
+  },
+  {
+    "id": "F02",
+    "category": "功能",
+    "assertion": "点击预设 B5 后切换为华南 2025-08-01~08-31 日度窗口并识别台风异常",
+    "threshold": "异常桶数 >= 5 且区间文本含 2025-08-01 与 2025-08-31",
+    "evidence_selector": "[data-testid='preset-B5']"
+  },
+  {
+    "id": "F03",
+    "category": "功能",
+    "assertion": "时间粒度支持日、周、月切换并同步改变折线桶数与 CSV 桶数",
+    "threshold": "day 365 桶、month 12 桶（2025 全年未过滤），折线点数同步变化",
+    "evidence_selector": "[data-testid='granularity-day'], [data-testid='gran-week'], [data-testid='granularity-month']"
+  },
+  {
+    "id": "F04",
+    "category": "功能",
+    "assertion": "点击大区 chip（如华东）可切换大区筛选并实时改变 KPI 数值",
+    "threshold": "点击后 aria-pressed=true 且营收值变化",
+    "evidence_selector": "[data-testid='region-btn-0']"
+  },
+  {
+    "id": "F05",
+    "category": "功能",
+    "assertion": "点击渠道 chip（如跨境）与品类排行行可交叉组合筛选",
+    "threshold": "点击后 active-filter-count 递增且订单量改变",
+    "evidence_selector": "[data-testid='channel-btn-3'], [data-testid='bar-row-C06']"
+  },
+  {
+    "id": "F06",
+    "category": "功能",
+    "assertion": "异常点标注开关关闭时隐藏异常标注圆点与文字，开启时恢复",
+    "threshold": "关闭后 .anomaly-annotation 数量为 0，开启后 > 0（B5 下）",
+    "evidence_selector": "[data-testid='toggle-anomalies']"
+  },
+  {
+    "id": "F07",
+    "category": "功能",
+    "assertion": "仅看异常桶开关开启后折线仅保留异常桶序列",
+    "threshold": "line-point-count 等于 anomaly-count 数值",
+    "evidence_selector": "[data-testid='toggle-anomaly-only']"
+  },
+  {
+    "id": "F08",
+    "category": "功能",
+    "assertion": "品类搜索框输入关键词（如 锂电）后品类列表过滤为匹配项，清空后恢复",
+    "threshold": "输入锂电后 bar-count=1，清空后 bar-count=6",
+    "evidence_selector": "[data-testid='category-search']"
+  },
+  {
+    "id": "F09",
+    "category": "功能",
+    "assertion": "排序字段与方向切换后品类条形列表按所选指标有序排列",
+    "threshold": "降序相邻项 revenue 单调不增，切 asc 后单调不减",
+    "evidence_selector": "[data-testid='sort-select'], [data-testid='sort-dir-select']"
+  },
+  {
+    "id": "F10",
+    "category": "功能",
+    "assertion": "点击导出 CSV 触发浏览器下载，文件名以 .csv 结尾且带 UTF-8 BOM 与表头",
+    "threshold": "下载字节数 > 100，首行含 date_bucket,revenue,orders",
+    "evidence_selector": "[data-testid='export-csv-btn']"
+  },
+  {
+    "id": "Q01",
+    "category": "定量",
+    "assertion": "B1 全国月度营收精确为 28639137、订单 131405，误差 <= 0.01",
+    "threshold": "abs(页面值-基准) <= 0.01",
+    "evidence_selector": "[data-testid='kpi-revenue'], [data-testid='kpi-orders']"
+  },
+  {
+    "id": "Q02",
+    "category": "定量",
+    "assertion": "B2 华东华南直营电商营收 7436870、准时率 99.73%（误差 <=0.01）",
+    "threshold": "abs(页面值-基准) <= 0.01",
+    "evidence_selector": "[data-testid='kpi-revenue'], [data-testid='kpi-ontime-value']"
+  },
+  {
+    "id": "Q03",
+    "category": "定量",
+    "assertion": "B4 西南西北锂电日度营收 2221877、订单 8760（误差 <=0.01）",
+    "threshold": "abs(页面值-基准) <= 0.01",
+    "evidence_selector": "[data-testid='kpi-revenue'], [data-testid='kpi-orders']"
+  },
+  {
+    "id": "Q04",
+    "category": "定量",
+    "assertion": "B5 华南台风 8 月营收 453072、准时率 93.55%、缺货率 0.13%",
+    "threshold": "abs(页面值-基准) <= 0.01",
+    "evidence_selector": "[data-testid='kpi-revenue'], [data-testid='kpi-ontime-value'], [data-testid='kpi-stockout-value']"
+  },
+  {
+    "id": "Q05",
+    "category": "定量",
+    "assertion": "同比/环比按等长前窗与 365 天前移公式计算，B1 同比与环比均为 +16.02%",
+    "threshold": "abs(badge-16.02) <= 0.01",
+    "evidence_selector": "[data-testid='kpi-revenue-yoy']"
+  },
+  {
+    "id": "Q06",
+    "category": "定量",
+    "assertion": "B1 月度导出 CSV 行数 = 时间桶数 12 + 表头 1 = 13 行且首行等于 CSV_HEADERS",
+    "threshold": "CSV 非空行数 = 13",
+    "evidence_selector": "CSV download"
+  },
+  {
+    "id": "Q07",
+    "category": "定量",
+    "assertion": "B5 日度导出 CSV 行数 = 31 + 1 = 32 行，与状态栏 CSV 行数一致",
+    "threshold": "CSV 非空行数 = 32",
+    "evidence_selector": "CSV download"
+  },
+  {
+    "id": "Q08",
+    "category": "定量",
+    "assertion": "B5 异常检测至少识别出 2025-08-11 至 2025-08-16 中的 5 天以上台风冲击点",
+    "threshold": "anomaly-count >= 5 且含 '2025-08-11'",
+    "evidence_selector": "[data-testid='anomaly-count']"
+  },
+  {
+    "id": "Q09",
+    "category": "定量",
+    "assertion": "热力矩阵单元格聚合营收之和等于当前筛选下全区间总营收",
+    "threshold": "sum(heat-cell data-value) == KPI revenue（容差 0）",
+    "evidence_selector": "[data-testid='heatmap-table']"
+  },
+  {
+    "id": "Q10",
+    "category": "定量",
+    "assertion": "searchAndSort 纯函数对中文名称、编码与数值字段排序结果稳定且确定性可重算",
+    "threshold": "同一输入两次调用结果完全一致且顺序满足 sortBy/sortDir",
+    "evidence_selector": "reference/src/utils/metrics.js"
+  }
+]

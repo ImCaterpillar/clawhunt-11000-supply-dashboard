@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="sans-serif">
+<rect width="960" height="300" fill="#0f172a"/>
+<text x="28" y="44" fill="#f8fafc" font-size="22" font-weight="700">供应链多维运营数据驾驶舱 · 数据口径与维度结构 (#02188)</text>
+<rect x="40" y="80" width="160" height="52" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+<text x="120" y="112" text-anchor="middle" fill="#e2e8f0" font-size="16">华东大区</text>
+<rect x="220" y="80" width="160" height="52" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+<text x="300" y="112" text-anchor="middle" fill="#e2e8f0" font-size="16">华南大区</text>
+<rect x="400" y="80" width="160" height="52" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+<text x="480" y="112" text-anchor="middle" fill="#e2e8f0" font-size="16">华北大区</text>
+<rect x="580" y="80" width="160" height="52" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+<text x="660" y="112" text-anchor="middle" fill="#e2e8f0" font-size="16">西南大区</text>
+<rect x="760" y="80" width="160" height="52" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+<text x="840" y="112" text-anchor="middle" fill="#e2e8f0" font-size="16">西北大区</text>
+<rect x="40" y="160" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="180" y="187" text-anchor="middle" fill="#bfdbfe" font-size="15">C01 · 精密轴承</text>
+<rect x="340" y="160" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="480" y="187" text-anchor="middle" fill="#bfdbfe" font-size="15">C02 · 伺服电机</text>
+<rect x="640" y="160" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="780" y="187" text-anchor="middle" fill="#bfdbfe" font-size="15">C03 · 工业传感器</text>
+<rect x="40" y="216" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="180" y="243" text-anchor="middle" fill="#bfdbfe" font-size="15">C04 · 铝合金型材</text>
+<rect x="340" y="216" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="480" y="243" text-anchor="middle" fill="#bfdbfe" font-size="15">C05 · 特种包装箱</text>
+<rect x="640" y="216" width="280" height="44" rx="6" fill="#172554" stroke="#60a5fa"/>
+<text x="780" y="243" text-anchor="middle" fill="#bfdbfe" font-size="15">C06 · 锂电电芯</text>
+</svg>

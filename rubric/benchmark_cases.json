@@ -1,0 +1,254 @@
+[
+  {
+    "id": "B1",
+    "label": "全国全渠道·2025月度",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "regions": [],
+    "channels": [],
+    "categories": [],
+    "granularity": "month",
+    "metrics": {
+      "revenue": 28639137,
+      "orders": 131405,
+      "onTimeRate": 99.89,
+      "stockoutRate": 0,
+      "avgOrderValue": 217.95,
+      "momRevenue": 16.02,
+      "yoyRevenue": 16.02,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 12,
+      "anomalyCount": 0
+    },
+    "anomaly_keys": []
+  },
+  {
+    "id": "B2",
+    "label": "华东+华南·直营+电商·2025月度",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "regions": [
+      "华东",
+      "华南"
+    ],
+    "channels": [
+      "直营",
+      "电商"
+    ],
+    "categories": [],
+    "granularity": "month",
+    "metrics": {
+      "revenue": 7436870,
+      "orders": 26280,
+      "onTimeRate": 99.73,
+      "stockoutRate": 0,
+      "avgOrderValue": 282.99,
+      "momRevenue": 15.4,
+      "yoyRevenue": 15.4,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 12,
+      "anomalyCount": 0
+    },
+    "anomaly_keys": []
+  },
+  {
+    "id": "B3",
+    "label": "华北·经销·2025-07至12月周度",
+    "startDate": "2025-07-01",
+    "endDate": "2025-12-31",
+    "regions": [
+      "华北"
+    ],
+    "channels": [
+      "经销"
+    ],
+    "categories": [],
+    "granularity": "week",
+    "metrics": {
+      "revenue": 816096,
+      "orders": 3312,
+      "onTimeRate": 100,
+      "stockoutRate": 0,
+      "avgOrderValue": 246.41,
+      "momRevenue": -3.46,
+      "yoyRevenue": 16.56,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 27,
+      "anomalyCount": 1
+    },
+    "anomaly_keys": [
+      "2025-12-29"
+    ]
+  },
+  {
+    "id": "B4",
+    "label": "西南+西北·锂电电芯·2025全年日度",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "regions": [
+      "西南",
+      "西北"
+    ],
+    "channels": [],
+    "categories": [
+      "锂电电芯"
+    ],
+    "granularity": "day",
+    "metrics": {
+      "revenue": 2221877,
+      "orders": 8760,
+      "onTimeRate": 100,
+      "stockoutRate": 0,
+      "avgOrderValue": 253.64,
+      "momRevenue": 16.07,
+      "yoyRevenue": 16.07,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 365,
+      "anomalyCount": 7
+    },
+    "anomaly_keys": [
+      "2025-06-15",
+      "2025-06-16",
+      "2025-06-18",
+      "2025-11-15",
+      "2025-11-16",
+      "2025-11-17",
+      "2025-11-18"
+    ]
+  },
+  {
+    "id": "B5",
+    "label": "华南·台风窗口8月日度",
+    "startDate": "2025-08-01",
+    "endDate": "2025-08-31",
+    "regions": [
+      "华南"
+    ],
+    "channels": [],
+    "categories": [],
+    "granularity": "day",
+    "metrics": {
+      "revenue": 453072,
+      "orders": 2232,
+      "onTimeRate": 93.55,
+      "stockoutRate": 0.13,
+      "avgOrderValue": 202.99,
+      "momRevenue": -21.48,
+      "yoyRevenue": -2.19,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 31,
+      "anomalyCount": 6
+    },
+    "anomaly_keys": [
+      "2025-08-11",
+      "2025-08-12",
+      "2025-08-13",
+      "2025-08-14",
+      "2025-08-15",
+      "2025-08-16"
+    ]
+  },
+  {
+    "id": "B6",
+    "label": "华东·跨境·2025-05至06月日度",
+    "startDate": "2025-05-01",
+    "endDate": "2025-06-30",
+    "regions": [
+      "华东"
+    ],
+    "channels": [
+      "跨境"
+    ],
+    "categories": [],
+    "granularity": "day",
+    "metrics": {
+      "revenue": 316942,
+      "orders": 1103,
+      "onTimeRate": 100,
+      "stockoutRate": 0,
+      "avgOrderValue": 287.35,
+      "momRevenue": 26.13,
+      "yoyRevenue": 38.67,
+      "momOrders": 0.46,
+      "yoyOrders": 0.46,
+      "buckets": 61,
+      "anomalyCount": 7
+    },
+    "anomaly_keys": [
+      "2025-05-19",
+      "2025-05-20",
+      "2025-05-21",
+      "2025-05-22",
+      "2025-05-23",
+      "2025-05-24",
+      "2025-06-17"
+    ]
+  },
+  {
+    "id": "B7",
+    "label": "跨境渠道·工业传感器+伺服电机·2025月度",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "regions": [],
+    "channels": [
+      "跨境"
+    ],
+    "categories": [
+      "工业传感器",
+      "伺服电机"
+    ],
+    "granularity": "month",
+    "metrics": {
+      "revenue": 1841865,
+      "orders": 10953,
+      "onTimeRate": 99.89,
+      "stockoutRate": 0.01,
+      "avgOrderValue": 168.16,
+      "momRevenue": 16.86,
+      "yoyRevenue": 16.86,
+      "momOrders": 0.03,
+      "yoyOrders": 0.03,
+      "buckets": 12,
+      "anomalyCount": 0
+    },
+    "anomaly_keys": []
+  },
+  {
+    "id": "B8",
+    "label": "西北+华北·直营+经销·2025 Q4周度",
+    "startDate": "2025-10-01",
+    "endDate": "2025-12-31",
+    "regions": [
+      "西北",
+      "华北"
+    ],
+    "channels": [
+      "直营",
+      "经销"
+    ],
+    "categories": [],
+    "granularity": "week",
+    "metrics": {
+      "revenue": 1312689,
+      "orders": 6624,
+      "onTimeRate": 100,
+      "stockoutRate": 0,
+      "avgOrderValue": 198.17,
+      "momRevenue": 4.87,
+      "yoyRevenue": 16.88,
+      "momOrders": 0,
+      "yoyOrders": 0,
+      "buckets": 14,
+      "anomalyCount": 2
+    },
+    "anomaly_keys": [
+      "2025-09-29",
+      "2025-12-29"
+    ]
+  }
+]
